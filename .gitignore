@@ -1,0 +1,25 @@
+# ======================
+# Laravel
+# ======================
+siakad-backend/vendor/
+siakad-backend/.env
+siakad-backend/storage/*.key
+siakad-backend/storage/logs/
+siakad-backend/storage/framework/
+siakad-backend/bootstrap/cache/
+
+# ======================
+# Expo / React Native
+# ======================
+siakad-mobile/node_modules/
+siakad-mobile/.expo/
+siakad-mobile/dist/
+siakad-mobile/.env
+siakad-mobile/npm-debug.log*
+siakad-mobile/yarn-error.log*
+
+# ======================
+# OS & Editor
+# ======================
+.DS_Store
+.vscode/
